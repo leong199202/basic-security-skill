@@ -109,6 +109,7 @@ Each check has a stable ID so new threats can be compared against what is alread
 | Request limits, tokens, logs, runtimes and key rotation (added 2026-11-08) | SEC-73 – SEC-77 |
 | Install-time code, unowned domains, AI skills and fast patching (added 2026-11-20) | SEC-78 – SEC-82 |
 | Self-hosted AI, auto-enabled tools, AI traces, database views and phishing-proof logins (added 2026-11-20) | SEC-83 – SEC-87 |
+| Localhost trust, key forwarding, social login, command options and temp files (added 2026-11-30) | SEC-88 – SEC-92 |
 | Mobile | SEC-M1 – SEC-M4 |
 
 New checks are appended with new IDs; existing IDs are never renumbered.
@@ -120,7 +121,7 @@ Every week the top AI-coding security issues are reviewed against this skill. Is
 ## Credits
 
 - SEC-01 to SEC-30 and SEC-M1 to SEC-M4 are based on [The Complete Pre-Launch Security Checklist for Vibe-Coded Apps](https://app.notion.com/p/The-Complete-Pre-Launch-Security-Checklist-for-Vibe-Coded-Apps-3b7512560bf28158a7a9e80ce3849e1e) (Notion).
-- SEC-31 to SEC-40 came from the 2026-10 research review, and SEC-41 to SEC-50 from the 2026-10-19 reviews, and SEC-51 to SEC-58 from the 2026-10-30 review. SEC-59 to SEC-67 and LAW-01 to LAW-17 came from the 2026-10-30 pre-launch checklist review, SEC-68 to SEC-77 from the 2026-11-08 reviews, and SEC-78 to SEC-87 from the 2026-11-20 reviews. Each check's source links are listed in the **Sources** section of [`SKILL.md`](skills/basic-security/SKILL.md#sources).
+- SEC-31 to SEC-40 came from the 2026-10 research review, and SEC-41 to SEC-50 from the 2026-10-19 reviews, and SEC-51 to SEC-58 from the 2026-10-30 review. SEC-59 to SEC-67 and LAW-01 to LAW-17 came from the 2026-10-30 pre-launch checklist review, SEC-68 to SEC-77 from the 2026-11-08 reviews, SEC-78 to SEC-87 from the 2026-11-20 reviews, and SEC-88 to SEC-92 from the 2026-11-30 review. Each check's source links are listed in the **Sources** section of [`SKILL.md`](skills/basic-security/SKILL.md#sources).
 
 ## Disclaimer
 
@@ -139,4 +140,4 @@ By using this skill you accept that you use it at your own risk.
 
 ---
 
-Last updated: 2026-11-20
+Last updated: 2026-11-30
